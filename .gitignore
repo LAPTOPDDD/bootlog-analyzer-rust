@@ -1,0 +1,18 @@
+# Rust build artifacts
+/target
+**/*.rs.bk
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Local exports / runtime snapshots
+*.csv
+*.jsonl
+bootlog_recommendations_*.txt
+history_v2.json

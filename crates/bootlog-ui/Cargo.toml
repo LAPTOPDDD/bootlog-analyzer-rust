@@ -1,0 +1,9 @@
+[package]
+name = "bootlog-ui"
+version = "0.2.0"
+edition = "2024"
+
+[dependencies]
+bootlog-core = { path = "../bootlog-core" }
+chrono = "0.4"
+eframe = "0.31"
